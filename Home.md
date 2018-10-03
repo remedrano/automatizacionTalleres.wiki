@@ -2,7 +2,7 @@
 ## Integrantes
 * Felipe Martínez
 * Rafael Medrano
-* Hada Cruz
+* Natalia Angel
 
 [Actas de reuniones](Actas-de-reuniones)
 
