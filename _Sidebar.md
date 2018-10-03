@@ -1,4 +1,4 @@
 Estructura de la wiki
 
 * Actas
-* * Acta #1
+** Acta #1
