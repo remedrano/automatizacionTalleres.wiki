@@ -5,7 +5,7 @@
 ## 2. Asistentes
 * Felipe Martinez
 * Rafael Medrano
-* Hada Cruz
+* Natalia Angel
 ## 3. Reporteadores
 * Felipe Martinez
 * Rafael Medrano
