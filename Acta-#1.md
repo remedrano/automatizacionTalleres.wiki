@@ -14,7 +14,7 @@
 
 | Integrante |No. Tareas Asignadas | No. Tareas Completadas |Esfuerzo invertido | Compromisos | Comentarios |
 |-----------------------------------|--------------------------------------------------|--------------------------------------------------|--------------------------------------------------|--------------------------------------------------|--------------------------------------------------|
-| Felipe Martinez                   |1 |1 | 3 Horas | Completar la Wiki con los detalles del alcance definidos en la reunión |  |
+| Felipe Martinez                   |1 |1 | 3 Horas | Completar la Wiki con los detalles del alcance definidos en la reunión | - |
 | Rafael Medrano                    |1 |1 | 3 Horas |Crear video y acta de reunión| - |
 | Natalia Angel                   | 1 |1 |3 horas | Crear historias de usuario en Trello | - |
 
