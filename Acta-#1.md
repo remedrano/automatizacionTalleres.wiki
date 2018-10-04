@@ -9,7 +9,7 @@
 ## 3. Reporteadores
 * Felipe Martinez
 * Rafael Medrano
-* Hada Cruz
+* Natalia Angel
 ## 4. Seguimiento
 
 | Integrante |No. Tareas Asignadas | No. Tareas Completadas |Esfuerzo invertido | Compromisos | Comentarios |
